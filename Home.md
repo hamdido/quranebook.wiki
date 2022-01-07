@@ -1,4 +1,5 @@
-Quran EBook
+Quran Tranlsation EBooks
 
-* quran_en.epub
-* quran_bg.epub
+* [Quran EN](./quran_en.epub)
+* [Quran BG](./quran_bg.epub)
+* [Quran TR](./quran_tr.epub)
