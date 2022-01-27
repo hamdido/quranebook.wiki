@@ -1,4 +1,4 @@
-Quran Tranlsation EBooks
+Quran Tranlation EBooks
 
 Mobi Format
 * [Quran EN](./quran_en.epub)
